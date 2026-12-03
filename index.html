@@ -4,114 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web/src/regular/style.css">
-    <link 
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
-    rel="stylesheet"
->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <title>Gabi Bolos</title>
 </head>
 
 <body>
     <header class="Menu">
-        <div class="logo">
-            <img src="Imagens/logo_transparente.png copia.png" alt="Gabi Bolos" class="cupcake logo-clara">
-            <img src="Imagens/gabi_bolos_fundo_transparente.png copia.png" alt="Gabi Bolos" class="cupcake logo-escura">
-        </div>
+        <a class="logo" href="index.html">
+            <img src="Imagens/LogotipoEleganteGabiBolos_transparente_menor.png" alt="Gabi Bolos" class="cupcake logo-clara">
+            <img src="Imagens/LogotipoEleganteGabiBolos_modo_escuro_transparente.png" alt="Gabi Bolos" class="cupcake logo-escura">
+        </a>
 
         <nav class="nav">
-            <a href="#inicio">Início</a>
+            <a href="index.html">Início</a>
             <a href="cardapio.html">Cardápio</a>
             <a href="bolos.html">Bolos</a>
             <a href="#contato">Contato</a>
         </nav>
 
-           <div class="pedido">
+        <div class="pedido">
+            <a class="botao2" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer
+                pedido</a>
             <button id="theme-toggle" aria-label="Alternar Tema" class="toggle-tema">
                 <i class="ph ph-sun icone-sol"></i>
                 <i class="ph ph-moon icone-lua"></i>
             </button>
-            <a class="botao2" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
-        </div> 
-        <div class="hamburger" role="button" tabindex="0" aria-label="Abrir menu">☰</div>  
+        </div>
 
+        <div class="hamburger" role="button" tabindex="0" aria-label="Abrir menu">☰</div>
     </header>
 
-    <main class="main-inicio">
-        <!-- Seção inicial: banners e apresentação -->
-        <section id="inicio" aria-label="Apresentação da Gabi Bolos">
-            <section class="principal">
-                <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
-
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"
-                            aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
-                    </div>
-
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <div class="banner-slide banner-imagem">
-                                <img src="Imagens/banner_bolos_doces_sem_texto.png" alt="Bolo da Gabi Bolos">
-                                <div class="banner-legenda legenda-esquerda">
-                                    <h5>Bolos e doces</h5>
-                                    <h2>Transformando momentos especiais em sabores <span>inesquecíveis</span></h2>
-                                    <p>Cada sobremesa é feita à mão com dedicação, atenção e muito carinho.</p>
-                                    <div class="botoes">
-                                        <a class="botao-link" href="cardapio.html">Ver cardápio</a>
-                                        <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fazer pedido</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="banner-slide banner-imagem">
-                                <img src="Imagens/banner_bolos_divertido_sem_texto.png" alt="Bolos personalizados da Gabi Bolos">
-                                <div class="banner-legenda legenda-direita">
-                                    <h2>Sério no sabor, <span>divertido na comemoração.</span></h2>
-                                    <p>Os bolos mais incríveis para os seus dias mais felizes!</p>
-                                    <div class="botoes">
-                                        <a class="botao-link" href="bolos.html">Ver bolos</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="banner-slide banner-imagem">
-                                <img src="Imagens/banner_bolo_carinho_sem_texto.png" alt="Bolo artesanal da Gabi Bolos">
-                                <div class="banner-legenda legenda-esquerda">
-                                    <h5>Feito com carinho</h5>
-                                    <h2>Cada fatia com um toque de <span>afeto</span></h2>
-                                    <p>Receitas artesanais para adoçar o seu dia. Faça sua encomenda e surpreenda quem você ama.</p>
-                                    <div class="botoes">
-                                        <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Encomendar</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Anterior</span>
-                    </button>
-
-                    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Próximo</span>
-                    </button>
+      <main class="main-inicio">
+        <section id="inicio" class="hero" aria-label="Apresentação da Gabi Bolos">
+            <div id="myCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6500">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
                 </div>
-            </section>
+                <div class="carousel-inner">
+                <div class="carousel-item s1 active">
+                    <div class="banner-in wrap">
+                        <div class="banner-legenda">
+                            <h5>Bolos e doces</h5>
+                            <h2>Transformando momentos especiais em sabores <span>inesquecíveis</span></h2>
+                            <p>Cada sobremesa é feita à mão com dedicação, atenção e muito carinho.</p>
+                            <div class="botoes"><a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fazer pedido</a><a class="botao-texto" href="cardapio.html">Ver cardápio</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item s2">
+                    <div class="banner-in wrap">
+                        <div class="banner-legenda">
+                            <h5>Bolos personalizados</h5>
+                            <h2>Sério no sabor, <span>divertido na comemoração.</span></h2>
+                            <p>Os bolos mais incríveis para os seus dias mais felizes!</p>
+                            <div class="botoes"><a class="botao-link" href="bolos.html">Ver bolos</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item s3">
+                    <div class="banner-in wrap">
+                        <div class="banner-legenda">
+                            <h5>Feito com carinho</h5>
+                            <h2>Cada fatia com um toque de <span>afeto</span></h2>
+                            <p>Receitas artesanais para adoçar o seu dia. Faça sua encomenda e surpreenda quem você ama.</p>
+                            <div class="botoes"><a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Encomendar</a></div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
         </section>
-    </main><br>
+    </main>
+
 
     <section>
         <div class="titulo-secao">
@@ -175,22 +153,23 @@
     <section aria-labelledby="titulo-bolos">
         <h2 class="diferencial" id="titulo-bolos">Nossos Bolos</h2>
         <div id="Sobremesa" class="galeria-bolos">
-        <article class="bolos-card">
-            <img src="Imagens/preto.jpeg" class="imagem-bolo" loading="lazy" alt="Bolo">
-        </article>
-        <article class="bolos-card">
-            <img src="Imagens/branco.jpeg" class="imagem-bolo" loading="lazy" alt="Bolo">
-        </article>
-        <article class="bolos-card">
-            <img src="Imagens/marrom bombom.jpeg" class="imagem-bolo" loading="lazy" alt="Bolo">
-        </article>
+            <article class="bolos-card">
+                <img src="Imagens/preto.jpeg" class="imagem-bolo" loading="lazy" alt="Bolo">
+            </article>
+            <article class="bolos-card">
+                <img src="Imagens/branco.jpeg" class="imagem-bolo" loading="lazy" alt="Bolo">
+            </article>
+            <article class="bolos-card">
+                <img src="Imagens/marrom bombom.jpeg" class="imagem-bolo" loading="lazy" alt="Bolo">
+            </article>
         </div>
     </section>
 
     <footer class="rodape" id="contato">
         <h3>Gabi Bolos</h3>
         <p>Bolos e doces feitos à mão, com dedicação e muito carinho.</p>
-        <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fale pelo WhatsApp</a>
+        <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i
+                class="bi bi-whatsapp"></i> Fale pelo WhatsApp</a>
         <small>&copy; 2026 Gabi Bolos</small>
     </footer>
 
